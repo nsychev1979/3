@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Актеры | AbsoluteCinema</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+<body>
+
+<header>
+<div class="container header">
+
+<div class="logo">
+<img src="../assets/logo.png" alt="Absolute Cinema">
+<h1>AbsoluteCinema</h1>
+</div>
+
+<nav>
+<a href="../index.html">Главная</a>
+<a href="../index.html#movies">Фильмы</a>
+<a href="actors.html">Актеры</a>
+<a href="../index.html#contact">Контакты</a>
+</nav>
+
+<button id="themeBtn">Тема</button>
+
+</div>
+</header>
+
+<main class="container">
+
+<h2 class="page-title">Популярные актеры</h2>
+
+<div class="actors">
+
+<div class="actor">
+
+<img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/9c33caef-be28-4257-b7ed-a407698f1a32/280x420">
+
+<h3>Леонардо ДиКаприо</h3>
+
+<p>Фильмов: 91</p>
+
+<a class="btn" href="https://www.kinopoisk.ru/name/6750/" target="_blank">
+Подробнее
+</a>
+
+</div>
+
+<div class="actor">
+
+<img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1777765/7d4eb861-1f80-44da-b75e-7f365d0fc3da/280x420">
+
+<h3>Брэд Питт</h3>
+
+<p>Фильмов: 117</p>
+
+<a class="btn" href="https://www.kinopoisk.ru/name/25584/" target="_blank">
+Подробнее
+</a>
+
+</div>
+
+<div class="actor">
+
+<img src="https://avatars.mds.yandex.net/get-kinopoisk-image/4483445/47d2cb7a-6bc7-44bc-ba55-16b9d4855acd/280x420">
+
+<h3>Роберт Дауни мл.</h3>
+
+<p>Фильмов: 103</p>
+
+<a class="btn" href="https://www.kinopoisk.ru/name/10096/" target="_blank">
+Подробнее
+</a>
+
+</div>
+
+<div class="actor">
+
+<img src="https://avatars.mds.yandex.net/get-kinopoisk-image/10671298/ab4697b5-dc63-4168-84fc-9d6481408219/280x420">
+
+<h3>Киану Ривз</h3>
+
+<p>Фильмов: 95</p>
+
+<a class="btn" href="https://www.kinopoisk.ru/name/2176/" target="_blank">
+Подробнее
+</a>
+
+</div>
+
+</div>
+
+</main>
+
+<footer>
+<div class="container">
+<p>2026 AbsoluteCinema</p>
+</div>
+</footer>
+
+<script>
+
+const themeBtn = document.getElementById('themeBtn');
+
+if(localStorage.getItem('theme') === 'light'){
+document.body.classList.add('light');
+}
+
+themeBtn.addEventListener('click', () => {
+
+document.body.classList.toggle('light');
+
+if(document.body.classList.contains('light')){
+localStorage.setItem('theme','light');
+}else{
+localStorage.setItem('theme','dark');
+}
+
+});
+
+</script>
+
+</body>
+</html>
